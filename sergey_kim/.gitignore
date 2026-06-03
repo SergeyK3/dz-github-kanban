@@ -1,0 +1,30 @@
+# Packaging
+orgdiag.egg-info/
+*.egg-info/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Секреты (пример: colabs/.env.example)
+colabs/.env
+colabs/.env.*
+!colabs/.env.example
+
+# Локальное окружение
+colabs/venv/
+
+# Сгенерированные отчёты (пересоздаются прогоном)
+html_out/*.html
+colabs/reports/*.pdf
+
+# Office lock files
+~$*
+
+# Исходные схемы — в git (глобальный exclude репо игнорирует *.png)
+!images/
+!images/**
+
+# Кэш прогонов (опционально; sample в cache/ можно держать в git)
+# cache/**/*
+# !cache/medclinic3_org.json

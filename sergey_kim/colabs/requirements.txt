@@ -1,0 +1,11 @@
+ipywidgets
+jupyter
+matplotlib
+openai
+pandas
+Pillow
+pypdf
+PyPDF2
+python-docx
+python-dotenv
+reportlab
